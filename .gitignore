@@ -1,0 +1,9 @@
+# Ignore datasets
+datasets/raw/
+*.csv
+*.xlsx
+
+# Ignore virtual environment
+venv/
+__pycache__/
+.ipynb_checkpoints/
